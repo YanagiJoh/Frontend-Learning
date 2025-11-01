@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    // let fun1 = (a,b,c,d,... arr) => {
+    //     console.log(a,b,c,d)
+    //     console.log(arr)
+    // }
+
+    // fun1(1,2,3,4,5,6,7,8,9)
+
+    // let arr = [1,2,3]
+
+    // let fun1 = (a,b,c) => {
+    //     console.log(a,b,c)
+    // }
+
+    // fun1(... arr)
+
+    let a = [1,2,3]
+    let b = [4,5,6]
+    let c = [7,8,9]
+
+    let d = [...a,...b,...c]
+    console.log(d)
+
+    let person1 = {name:"yang"}
+    let person2 = {age:"30"}
+    let person3 = {gender:"boy"}
+    let person4 = {...person1,...person2,...person3}
+
+    console.log(person4)
+
+</script>
+<body>
+    
+    
+</body>
+</html>

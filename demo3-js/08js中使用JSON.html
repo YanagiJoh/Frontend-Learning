@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      var personStr =
+        '{"name":"James","age":23,"dog":{"dname":"Boby"},"loveSingers":["LadyGaGa","JustinBiber","BrunoMars"],"friends":[{"fname":"Tom"},{"fname":"Jane"},{"fname":"David"}]}';
+      var person = JSON.parse(personStr);
+      console.log(personStr);
+      console.log(person);
+      console.log(person.name);
+      console.log(person.dog.dname);
+      console.log(person.loveSingers[0]);
+      console.log(person.friends[0].fname);
+
+      var personStr2 = JSON.stringify(person);
+      console.log(personStr2);
+    </script>
+  </head>
+  <body></body>
+</html>

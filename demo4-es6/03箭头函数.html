@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+
+    // let fun1 = function(){}
+    // let fun2 = () => {}
+    // let fun3 = (x) => {return x + 1}
+    // let fun4 = x => {return x + 1}
+    // let fun5 = x => console.log(x)
+    // let fun6 = x + 1
+
+    console.log(this)
+    let person = {
+
+        name:'yang',
+        showName:function(){
+            console.log(this.name)
+        },
+
+        viewName:() => {
+            console.log(this)
+        }
+    }
+
+    person.showName()
+    person.viewName()
+
+
+</script>
+<body>
+    
+</body>
+</html>

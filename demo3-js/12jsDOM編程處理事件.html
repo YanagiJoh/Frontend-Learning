@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <script></script>
+  <script>
+    window.onload = function () {
+      var div1 = document.getElementById("d1");
+      div1.onclick = function () {
+        div1.style.backgroundColor = "red";
+      };
+
+      var btn = document.getElementById("btn1");
+      btn.onclick = function () {
+        alert("按鈕單擊了");
+        div1.onclick();
+      };
+    };
+  </script>
+  <style>
+    .div1 {
+      width: 100px;
+      height: 100px;
+      background-color: yellowgreen;
+    }
+  </style>
+  <body>
+    <div id="d1" class="div1"></div>
+    <button id="btn1">按鈕</button>
+
+    <a href="13jsBOM編程常見API.html">13頁</a>
+  </body>
+</html>

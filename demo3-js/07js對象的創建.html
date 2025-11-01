@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <script>
+      //   var person = new Object();
+
+      //   person.name = "Tom";
+      //   person.age = 20;
+
+      //   person.eat = function (food) {
+      //     console.log(this.age + "歳" + this.name + food + "を食べている");
+      //   };
+
+      //   console.log(person.name);
+      //   console.log(person.age);
+
+      //   person.eat("火鍋");
+
+      var person = {
+        "age": 10,
+        "name": "Tom",
+        "eat": function (food) {
+          console.log(this.age + "歳" + this.name + food + "を食べている");
+        },
+      };
+
+      console.log(person.name);
+      console.log(person.age);
+
+      person.eat("火鍋");
+    </script>
+  </head>
+  <body></body>
+</html>

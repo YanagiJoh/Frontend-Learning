@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+
+    class Person{
+
+        #n;
+        age;
+
+        get name (){
+            console.log("getter")
+            return this.#n
+        }
+
+        set name (n){
+            console.log("setter")
+            this.#n = n
+        }
+
+        eat(food){
+            console.log(`${this.age}岁的${this.#n}正在吃${food}`)
+        }
+
+        static sum(a,b){
+            return a+b
+        }
+
+        constructor(name,age){
+            this.#n = name
+            this.age = age
+        }
+
+    }
+
+    let person = new Person("zhang",20)
+    // person.name = "yang"
+    // person.age = 30
+    console.log(person.name)
+    console.log(person)
+    person.eat("火鍋")
+
+    console.log(Person.sum(1,2))
+
+    class Student extends Person{
+        score;
+        study(){
+            console.log(`${this.age}岁的${this.name}正在努力学习,考试获得了${this.score}分`)
+        }
+        
+        constructor(name,age,score){
+            super(name,age)
+            this.score = score
+        }
+    }
+
+    let stu = new Student("wang",20,80)
+    stu.study()
+
+</script>
+<body>
+    
+</body>
+</html>

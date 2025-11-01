@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      function changeAttribute() {
+        var in1 = document.getElementById("in1");
+        console.log(in1.type);
+        console.log(in1.value);
+
+        in1.type = "button";
+        in1.value = "嗨";
+      }
+
+      function changeStyle() {
+        var in1 = document.getElementById("in1");
+        in1.style.color = "green";
+        in1.style.borderRadius = "5px";
+      }
+
+      function changeText() {
+        var div01 = document.getElementById("div01");
+        console.log(div01.innerText);
+        //div01.innerText = "嗨";
+        div01.innerHTML = "<h1>嗨</h1>"
+      }
+    </script>
+    <style>
+      #in1 {
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <input id="in1" type="text" value="hello" />
+    <div id="div01">hello</div>
+
+    <hr />
+    <button onclick="changeAttribute()">操作屬性</button>
+    <button onclick="changeStyle()">操作樣式</button>
+    <button onclick="changeText()">操作文本</button>
+  </body>
+</html>

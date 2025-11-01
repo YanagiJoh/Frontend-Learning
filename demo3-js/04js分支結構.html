@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <script>
+      /*var monthStr = prompt("月を入力してください:");
+      console.log(typeof monthStr);
+      var month = Number.parseInt(monthStr);
+
+      if ((month == 12) | (month == 1) | (month == 2)) {
+        console.log("冬");
+      } else if (month >= 3 && month <= 5) {
+        console.log("春");
+      } else if (month >= 6 && month <= 8) {
+        console.log("夏");
+      } else if (month >= 9 && month <= 11) {
+        console.log("秋");
+      } else {
+        console.log("正しい月を入力してください");
+      }*/
+
+      if (new Object()) {
+        console.log(true);
+      } else {
+        console.log(false);
+      }
+
+      if ("false") {
+        console.log(true);
+      } else {
+        console.log(false);
+      }
+
+      if (3.1) {
+        console.log(true);
+      } else {
+        console.log(false);
+      }
+
+      var monthStr = prompt("月を入力してください:");
+      var month = Number.parseInt(monthStr);
+
+      switch (month) {
+        case 3:
+        case 4:
+        case 5:
+          console.log("春");
+          break;
+        case 6:
+        case 7:
+        case 8:
+          console.log("夏");
+          break;
+        case 9:
+        case 10:
+        case 11:
+          console.log("秋");
+          break;
+        case 1:
+        case 2:
+        case 12:
+          console.log("冬");
+          break;
+        default:
+          console.log("正しい月を入力してください");
+      }
+    </script>
+  </head>
+  <body></body>
+</html>

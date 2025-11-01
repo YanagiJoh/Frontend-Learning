@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+
+  let arr = [11,22,33,44];
+
+  let [a,b,c,d,e = 10] = arr;
+  console.log(a,b,c,d,e);
+
+  let person = {
+    name : "yang",
+    age : 20
+  }
+
+  console.log(person.age,person.name);
+
+  let {name,age} = person;
+
+  console.log(age,name);
+
+  function showArr([a,b,c]){
+    console.log(a,b,c);
+  }
+
+  showArr(arr);
+
+</script>
+<body>
+    
+
+</body>
+</html>

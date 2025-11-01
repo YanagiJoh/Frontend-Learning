@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      function fun1() {
+        //alert("單擊了");
+        console.log("單擊了");
+      }
+      function fun2() {
+        //alert("單擊了2");
+        console.log("單擊了2");
+      }
+      function fun3() {
+        //alert("雙擊");
+        console.log("雙擊");
+      }
+      function fun4() {
+        console.log("鼠標懸停");
+      }
+      function fun5() {
+        console.log("鼠標移動");
+      }
+      function fun6() {
+        console.log("鼠標離開");
+      }
+      function fun7() {
+        console.log("按鍵按下");
+      }
+      function fun8() {
+        console.log("按鍵擡起");
+      }
+      function testFocus() {
+        console.log("ゲット出来た");
+      }
+      function testBlur() {
+        console.log("ゲット出来た2");
+      }
+      function testChange(value) {
+        console.log("内容が変わった" + value);
+      }
+      function testChange2(value) {
+        console.log("内容が変わった2" + value);
+      }
+      function testSubmit() {
+        //alert("フォームが提出された");
+
+        var flag = confirm("フォームを提出してもよろしいでしょうか？");
+        if (!flag) {
+          //event.preventDefault();
+          return false;
+        }
+        return true;
+      }
+      function testReset() {
+        alert("フォームはリセットされた");
+      }
+    </script>
+  </head>
+  <body>
+    <form
+      action="01js引入方式·.html"
+      method="get"
+      onsubmit="return testSubmit()"
+      onreset="testReset()"
+    >
+      ニックネーム：<input
+        type="text"
+        name="nickName"
+        onfocus="testFocus()"
+        onblur="testBlur()"
+        onchange="testChange(this.value)"
+      /><br />
+      アカウント：<input type="text" name="loginName" /><br />
+      都市:
+      <select onchange="testChange2(this.value)">
+        <option>北京</option>
+        <option>上海</option>
+        <option>広州</option>
+      </select>
+      <input type="submit" value="登録" />
+      <input type="reset" value="クリア" />
+    </form>
+
+    <hr />
+    <input
+      type="button"
+      value="按鈕"
+      onclick="fun1(),fun2()"
+      ondblclick="fun3()"
+    />
+    <br />
+    <img
+      src="img/log.png"
+      onmouseover="fun4()"
+      onmousemove="fun5()"
+      onmouseleave="fun6()"
+    />
+    <br />
+    <input type="text" onkeydown="fun7()" onkeyup="fun8()" />
+  </body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      function fun1() {
+        window.alert("hello");
+      }
+      function fun2() {
+        var res = window.prompt("hello,請輸入姓名");
+        console.log(res);
+      }
+      function fun3() {
+        var res = window.confirm("確定要刪除嗎？");
+        console.log(res);
+      }
+      function fun4() {
+        window,setTimeout(function(){
+          console.log("hello")
+        },2000);
+      }
+      function funA(){
+        history.back();
+      }
+      function funB(){
+        //history.forward();
+        history.go(1);
+      }
+      function funC(){
+        location.href = "https://www.baidu.com/";
+      }
+      function funD(){
+        sessionStorage.setItem("keya","valueA")
+        localStorage.setItem("keyb","valueB");
+      }
+      function funE(){
+        console.log(sessionStorage.getItem("keya"));
+        console.log(localStorage.getItem("keyb"));
+      }
+      function funF(){
+        console.log(sessionStorage.removeItem("keya"));
+        console.log(localStorage.removeItem("keyb"));
+      }
+    </script>
+  </head>
+  <body>
+    <hr>
+    <button onclick="funD()">存儲數據</button>
+    <button onclick="funE()">讀取數據</button>
+    <button onclick="funF()">清空數據</button>
+
+    <hr>
+    <button onclick="funC()">百度</button>
+
+    <hr>
+    <button onclick="funA()">上一頁</button>
+    <button onclick="funB()">下一頁</button>
+
+    <a href="https://www.baidu.com/">百度</a>
+
+    <hr>
+    <button onclick="fun1()">信息提示框</button>
+    <button onclick="fun2()">信息輸入框</button>
+    <button onclick="fun3()">信息確認框</button>
+    <button onclick="fun4()">兩秒鐘后向控制臺打印hello</button>
+
+  </body>
+</html>

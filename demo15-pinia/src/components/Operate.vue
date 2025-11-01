@@ -1,0 +1,26 @@
+<script setup>
+import { definedPerson } from '../store/store'
+let person = definedPerson()
+</script>
+
+<template>
+  <div>
+    <h1>用于修改pinia数据</h1>
+    名字:<input type="text" v-model="person.username"><br>
+    年龄:<input type="text" v-model="person.age"><br>
+    <span>{{ person.getAge }}</span>
+    爱好:
+    吃饭<input type="checkbox" value="吃饭" v-model="person.hobbies">
+    睡觉<input type="checkbox" value="睡觉" v-model="person.hobbies">
+    打游戏<input type="checkbox" value="打游戏" v-model="person.hobbies">
+    <br>
+    <button @click="person.doubleAge()">年龄加倍</button><br>
+    <button @click="person.$reset()">恢复默认</button>
+    <button @click="person.$patch({username:'奥特曼',age:20,hobbies:['晒太阳','打怪兽']})">变身奥特曼</button>
+    <hr>
+    展示一下person中的数据{{ person }}
+  </div>
+
+</template>
+
+<style scoped></style>

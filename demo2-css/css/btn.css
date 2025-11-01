@@ -1,0 +1,10 @@
+input {
+    width: 100px;
+    height: 40px;
+    background-color: greenyellow;
+    color: white;
+    font-size: 22px;
+    font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+    border: 2px solid green;
+    border-radius: 5px;
+  }

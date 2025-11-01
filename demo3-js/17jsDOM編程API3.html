@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      function addCs() {
+        var csli = document.createElement("li");
+        csli.id = "cs";
+        csli.innerText = "長沙";
+
+        var cityul = document.getElementById("city");
+        cityul.appendChild(csli);
+      }
+
+      function addCsBeforeSz() {
+        var csli = document.createElement("li");
+        csli.id = "cs";
+        csli.innerText = "長沙";
+
+        var cityul = document.getElementById("city");
+        var szli = document.getElementById("sz");
+        cityul.insertBefore(csli, szli);
+      }
+
+      function replaceSz() {
+        var csli = document.createElement("li");
+        csli.id = "cs";
+        csli.innerText = "長沙";
+
+        var cityul = document.getElementById("city");
+        var szli = document.getElementById("sz");
+        cityul.replaceChild(csli, szli);
+      }
+
+      function removeSz() {
+        var szli = document.getElementById("sz");
+        szli.remove();
+      }
+
+      function clearCity() {
+        var cityul = document.getElementById("city");
+        // var fc = cityul.firstChild;
+        // while (fc != null) {
+        //   fc.remove();
+        //   fc = cityul.firstChild;
+        // }
+        cityul.innerHTML = "";
+      }
+    </script>
+  </head>
+  <body>
+    <ul id="city">
+      <li id="bj">北京</li>
+      <li id="sh">上海</li>
+      <li id="sz">深圳</li>
+      <li id="gz">廣州</li>
+    </ul>
+
+    <hr />
+    <button onclick="addCs()">增加長沙</button>
+    <button onclick="addCsBeforeSz()">在深圳之前插入長沙</button>
+    <button onclick="replaceSz()">替換深圳</button>
+    <button onclick="removeSz()">刪除深圳</button>
+    <button onclick="clearCity()">清空列表</button>
+  </body>
+</html>

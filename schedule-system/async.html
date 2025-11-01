@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+
+  <body>
+    <script>
+      async function fun1() {
+        return 10;
+      }
+
+      async function fun2() {
+        //let res = await fun1()
+
+        try {
+          let res = await Promise.reject("something wrong");
+        } catch (e) {
+          console.log("catch got:" + e);
+        }
+
+        console.log("await got:" + res);
+      }
+
+      fun2();
+      // async function fun1() {
+      //     //return 10
+      //     //throw new Error("something wrong")
+      //     let promise = Promise.reject("heihei")
+      //     return promise
+      // }
+
+      // let promise = fun1()
+
+      // promise.then(
+      //     function(value){
+      //         console.log("success:" + value)
+      //     }
+      // ).catch(
+      //     function(value){
+      //         console.log("fail:" + value)
+      //     }
+      // )
+    </script>
+  </body>
+</html>

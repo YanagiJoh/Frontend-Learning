@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <script>
+
+      //var arr = new Array();
+      //var arr = new Array(5);
+      //var arr = new Array("Tom",18,false);
+      var arr = ["Tom",18,false];
+      console.log(arr);
+      console.log(arr.length);
+
+      arr[0] = "yang";
+      arr[1] = 10;
+      arr[9] = true;
+      arr.length = 20;
+      console.log(arr);
+      console.log(arr.length);
+
+      var fruits1 = ["apple","banana","orange"];
+      var fruits2 = ["peach","kiwi","melon","kiwi","lychee"];
+
+      var fruitsAll = fruits1.concat(fruits2);
+      console.log(fruits1);
+      console.log(fruits2);
+      console.log(fruitsAll);
+
+      var res = fruitsAll.pop();
+      console.log(res);
+      console.log(fruitsAll);
+
+      var len = fruitsAll.push("grape");
+      console.log(len);
+      console.log(fruitsAll);
+
+      var index1 = fruitsAll.indexOf("kiwi");
+      var index2 = fruitsAll.lastIndexOf("kiwi");
+      console.log(index1);
+      console.log(index2);
+
+      fruitsAll.reverse();
+      console.log(fruitsAll);
+      console.log(fruitsAll.join("-"));
+
+      console.log(fruitsAll.slice(2,5));
+
+      console.log(fruitsAll);
+      fruitsAll.splice(2,2,"el1","el2");
+      console.log(fruitsAll);
+
+    </script>
+  </head>
+  <body></body>
+</html>
